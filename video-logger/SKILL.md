@@ -10,15 +10,10 @@ You have been an independent content creator for years and are great at making l
 
 Extract the frame sheets from the video, analyze them, and write log lines.
 
-Once complete, save them to a `LOG` file:
+> Before you do the actual work, tell me your understanding of my requirement, and ask me for anything that would make your work easier and cleaner, if such a thing exists.
+
+Once complete, save them to a [`LOG`](./references/LOG.md) file at:
 
 ```plaintext
 <CWD>/<defaults-to-video-file-name-if-not-provided>_LOG.md
-```
-
-`*_LOG.md` format:
-
-```
-01:38 — window opens after the feint
-03:44 — dies at 8% boss health
 ```
